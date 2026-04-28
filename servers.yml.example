@@ -1,0 +1,4 @@
+servers:
+  - id: i-0cf...
+    label: "Example server"
+    url: http://exmaple.com
